@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/python-312:9.9-1796880996@sha256:36bf26017b3714508d969fdd792f86e715beb25f7b2c865171ca119900928d54
+FROM registry.access.redhat.com/ubi9/python-312:9.9-1797435087@sha256:2555bda33c1cc13eeaa909bb4433909dd28d4ea6b9011775ac93a1c4784c0c4c
 
 USER 0
 COPY ./openapi2jsonschema/ /src/openapi2jsonschema
